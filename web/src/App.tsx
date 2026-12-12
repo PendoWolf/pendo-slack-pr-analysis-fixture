@@ -44,6 +44,9 @@ export default function App() {
         <button data-testid="btn-increment" onClick={() => run("increment", api.increment)}>
           Increment
         </button>
+        <button data-testid="btn-qaw-slack-pr-rm1-1797038978304" onClick={() => run("qaw-slack-pr-rm1-1797038978304", api.increment)}>
+          QAW Slack PR rm1 1797038978304
+        </button>
         <button data-testid="btn-decrement" onClick={() => run("decrement", api.decrement)}>
           Decrement
         </button>
